@@ -2,11 +2,11 @@ class Scirooplot < Formula
   desc "ROOT-based C++ and Python framework to define, organize and generate plots"
   license "GPL-3.0-or-later"
 
-  version "4.0.0"
+  version "4.1.0"
   homepage "https://github.com/SciRooPlot/SciRooPlot"
   head "#{homepage}.git", branch: "master"
   url "#{homepage}/archive/refs/tags/v#{version}.tar.gz"
-  sha256 "6c7165854f8720c12a915be74499ab4120077b5753b309e91b0de44deaa22f20"
+  sha256 "3bddcbacb33c1191f20678d972c5ba5ffc6cfa82ef795b721947e1ce3ddfe53b"
 
   depends_on "cmake"
   depends_on "python"
